@@ -1,5 +1,5 @@
 ====== BOLETA TECHSTORE ======
-Cliente  : Tilin
+Cliente  : Brus
 DNI      : 60332438
 ------------------------------
 Producto : TEC-01 - Laptop IdeaPad 3
