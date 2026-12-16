@@ -13,14 +13,11 @@ double Boleta::calcularTotal() const {
 }
 
 double Boleta::calcularSubtotal() const {
-    // Si precioUnitario YA incluye IGV (18%):
     return calcularTotal() / 1.18;
-    // Si precioUnitario NO incluye IGV, usa en su lugar: return calcularTotal();
 }
 
 double Boleta::calcularIgv() const {
     return calcularTotal() - calcularSubtotal();
-    // Si precioUnitario NO incluye IGV, usa en su lugar: return calcularSubtotal() * 0.18;
 }
 
 void Boleta::imprimir() const {
