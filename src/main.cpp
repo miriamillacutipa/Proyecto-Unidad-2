@@ -130,25 +130,30 @@ int main() {
             esperarVolverMenu();
 
         } else if (op == 5) {
-            system("cls");
-            string cod;
-            cout << "--- VENDER PRODUCTO ---" << '\n';
-            cout << "Codigo del producto: ";
-            cin >> cod;
-            int cant = leerEntero("Cantidad a vender: ");
+         system("cls");
+         string cod, nombreCli, dniCli;
+         cout << "--- VENDER PRODUCTO ---" << '\n';
+         cin.ignore(numeric_limits<streamsize>::max(), '\n');
+         cout << "Nombre del cliente: ";
+         getline(cin, nombreCli);
+         cout << "DNI del cliente: ";
+         cin >> dniCli;
+         cout << "Codigo del producto: ";
+         cin >> cod;
+         int cant = leerEntero("Cantidad a vender: ");
 
-            string nombreProd = tienda.obtenerNombreProducto(cod);
-            double precioUnit = tienda.obtenerPrecioFinalProducto(cod);
+         string nombreProd = tienda.obtenerNombreProducto(cod);
+         double precioUnit = tienda.obtenerPrecioFinalProducto(cod);
 
-            tienda.venderProducto(cod, cant);
+         tienda.venderProducto(cod, cant);
 
-            if (!nombreProd.empty() && cant > 0 && precioUnit > 0.0) {
-                Boleta boleta(cod + " - " + nombreProd, cant, precioUnit);
-                cout << '\n';
-                boleta.imprimir();
-                boleta.guardarTxt();
-            }
-            esperarVolverMenu();
+         if (!nombreProd.empty() && cant > 0 && precioUnit > 0.0) {
+             Boleta boleta(nombreCli, dniCli, cod + " - " + nombreProd, cant, precioUnit);
+             cout << '\n';
+             boleta.imprimir();
+             boleta.guardarTxt();
+         }
+         esperarVolverMenu();
 
         } else if (op == 6) {
             system("cls");

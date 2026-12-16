@@ -1,6 +1,12 @@
-=== BOLETA TECHSTORE ===
+====== BOLETA TECHSTORE ======
+Cliente  : Tilin
+DNI      : 60332438
+------------------------------
 Producto : TEC-01 - Laptop IdeaPad 3
 Cantidad : 1
-Precio   : S/ 2472.00
-Total    : S/ 2472.00
-========================
+P. Unit. : S/ 2472.00
+------------------------------
+Subtotal : S/ 2094.92
+IGV (18%): S/ 377.08
+TOTAL    : S/ 2472.00
+==============================
